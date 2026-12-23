@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Sibling kernel workspace (kept outside AOSP Soong scan tree) -->
+  <remote name="dada-aosp" fetch="https://github.com/dada-aosp" />
+  <default remote="dada-aosp" revision="clo-17" sync-c="true" sync-tags="false" sync-j="4" />
+  <project path="sm8750" name="kernel_xiaomi_sm8750" />
+  <project path="sm8750-devicetrees" name="kernel_xiaomi_sm8750-devicetrees" />
+  <project path="sm8750-modules" name="kernel_xiaomi_sm8750-modules" />
+</manifest>

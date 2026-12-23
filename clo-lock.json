@@ -1,0 +1,83 @@
+{
+  "clo_qssi_tag": "LA.QSSI.17.0.r1-13400-qssi.0",
+  "clo_vendor_tag": "LA.VENDOR.15.4.0.r1-22500-pakala.QSSI16.0",
+  "dada_org": "dada-aosp",
+  "manifest_branch": "clo-17",
+  "techpacks": [
+    {
+      "name": "AUDIO_HANDSET.LA.10.0.R1",
+      "project": "techpack/audio/manifest",
+      "tag": "AU_TECHPACK_AUDIO_HANDSET.LA.10.0.R1.00.00.00.000.086",
+      "xml": "AU_TECHPACK_AUDIO_HANDSET.LA.10.0.R1.00.00.00.000.086.xml",
+      "included": "yes"
+    },
+    {
+      "name": "BTFM.LA.1.0.R1",
+      "project": "techpack/btfm/manifest",
+      "tag": "AU_TECHPACK_BTFM.LA.1.0.R1.00.00.00.000.091",
+      "xml": "AU_TECHPACK_BTFM.LA.1.0.R1.00.00.00.000.091.xml",
+      "included": "yes"
+    },
+    {
+      "name": "CAMERA.LA.5.0.R1",
+      "project": "techpack/camera/manifest",
+      "tag": "AU_TECHPACK_CAMERA.LA.5.0.R1.00.00.00.000.101",
+      "xml": "AU_TECHPACK_CAMERA.LA.5.0.R1.00.00.00.000.101.xml",
+      "included": "yes"
+    },
+    {
+      "name": "CV.LA.2.1.R1",
+      "project": "techpack/cv/manifest",
+      "tag": "AU_TECHPACK_CV.LA.2.1.R1.00.00.00.000.049",
+      "xml": "AU_TECHPACK_CV.LA.2.1.R1.00.00.00.000.049.xml",
+      "included": "yes"
+    },
+    {
+      "name": "DISPLAY.LA.5.0.R1",
+      "project": "techpack/display/manifest",
+      "tag": "AU_TECHPACK_DISPLAY.LA.5.0.R1.00.00.00.000.089",
+      "xml": "AU_TECHPACK_DISPLAY.LA.5.0.R1.00.00.00.000.089.xml",
+      "included": "yes"
+    },
+    {
+      "name": "GRAPHICS.LA.15.0.R1",
+      "project": "techpack/graphics/manifest",
+      "tag": "AU_TECHPACK_GRAPHICS.LA.15.0.R1.00.00.00.000.086",
+      "xml": "AU_TECHPACK_GRAPHICS.LA.15.0.R1.00.00.00.000.086.xml",
+      "included": "yes"
+    },
+    {
+      "name": "KERNEL.PLATFORM.4.0.R1",
+      "project": "kernelplatform/manifest",
+      "tag": "AU_LINUX_KERNEL.PLATFORM.4.0.R1.00.00.00.061.189",
+      "included": "ref_only"
+    },
+    {
+      "name": "LA.QSSI.15.0.R1",
+      "project": "la/system/manifest",
+      "tag": "AU_LINUX_ANDROID_LA.QSSI.15.0.R1.11.00.00.1136.200.00",
+      "included": "ref_only"
+    },
+    {
+      "name": "SENSORS.LA.5.0.R2",
+      "project": "techpack/sensors/manifest",
+      "tag": "AU_TECHPACK_SENSORS.LA.5.0.R2.00.00.00.000.048",
+      "xml": "AU_TECHPACK_SENSORS.LA.5.0.R2.00.00.00.000.048.xml",
+      "included": "yes"
+    },
+    {
+      "name": "VIDEO.LA.5.0.R1",
+      "project": "techpack/video/manifest",
+      "tag": "AU_TECHPACK_VIDEO.LA.5.0.R1.00.00.00.000.077",
+      "xml": "AU_TECHPACK_VIDEO.LA.5.0.R1.00.00.00.000.077.xml",
+      "included": "yes"
+    },
+    {
+      "name": "WLAN.LA.1.0.R1",
+      "project": "techpack/wlan/manifest",
+      "tag": "AU_TECHPACK_WLAN.LA.1.0.R1.00.00.00.000.103",
+      "xml": "AU_TECHPACK_WLAN.LA.1.0.R1.00.00.00.000.103.xml",
+      "included": "yes"
+    }
+  ]
+}
