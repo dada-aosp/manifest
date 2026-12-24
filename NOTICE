@@ -1,0 +1,24 @@
+dada-aosp manifest
+Copyright (C) 2026 dada-aosp
+
+This repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Upstream attribution:
+
+1. Qualcomm CodeLinaro
+   - https://git.codelinaro.org/clo/la
+
+   default.xml merges pinned Qualcomm CodeLinaro manifests for Android 17 QSSI
+   (LA.QSSI.17.0.r1-13400-qssi.0) and SM8750 vendor
+   (LA.VENDOR.15.4.0.r1-22500-pakala.QSSI16.0).
+
+2. Android Open Source Project
+   - https://source.android.com
+
+3. Xiaomi 15 community bring-up and The LineageOS Project
+   - https://github.com/xiaomi-dada
+   - https://github.com/LineageOS
+
+   The device, hardware, and kernel repositories referenced in default.xml and
+   kernel.xml build on the Xiaomi 15 bring-up work of xiaomi-dada and The
+   LineageOS Project.
